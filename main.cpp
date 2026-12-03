@@ -35,20 +35,41 @@ void cube_value() {
     (void)cube;
 }
 
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int brisk_signal();
-extern "C" void cedar_summit();
-extern "C" void misty_beacon();
-extern "C" void swift_ripple();
-extern "C" void radiant_beacon();
+extern "C" void silver_ripple();
+extern "C" void verdant_marble();
+extern "C" void lunar_lantern();
+extern "C" void verdant_cove();
 
 int main() {
     parity_count();
     average_values();
     vector_max();
     cube_value();
-    cedar_summit();
-    misty_beacon();
-    swift_ripple();
-    radiant_beacon();
+    greatest_divisor();
+    char_frequency();
+    silver_ripple();
+    verdant_marble();
+    lunar_lantern();
+    verdant_cove();
     return brisk_signal();
 }
